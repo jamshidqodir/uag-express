@@ -362,3 +362,13 @@ footer{padding-block:clamp(10px,1.6vw,20px)}
 .partners .plogo.relay img{height:22px;margin-top:6px}
 .partners .plogo.relay b{font-weight:700;font-size:1.05rem;color:#232F3E;letter-spacing:-.01em}
 @media (max-width:640px){.partners .plogo img{height:20px}.partners .plogo.ups img{height:28px}.partners .plogo.relay img{height:17px}}
+
+/* home hero: keep the cards on the road so the trailer logo stays visible */
+@media (min-width:1100px){
+  .hcard:not(.inner) .glass-stack{grid-template-columns:1fr 1fr;width:min(100%,580px);margin-bottom:-64px;position:relative;z-index:1}
+  .hcard:not(.inner) .gcard{grid-template-columns:80px 1fr}
+  .hcard:not(.inner) .hero-foot{justify-content:flex-start;gap:1rem 1.5rem}
+}
+@media (min-width:981px) and (max-width:1340px){
+  .hcard:not(.inner) > img.bg{object-position:62% 50%}
+}
